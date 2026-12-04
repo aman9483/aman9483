@@ -1,219 +1,140 @@
-&#x20;\<div align="center">
+<h1 align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=25&pause=1000&color=F7C610&background=FFFFFF00&width=435&lines=Hi+there!+I'm+Aman+Verma+👋;Passionate+Full+Stack+Web+Developer;Welcome+to+my+GitHub+profile!+" alt="Typing SVG" />
+</h1>
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&height=200&color=0:090979,50:00D4FF,100:7B2FF7&text=Aman%20Verma&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Backend%20Developer%20%7C%20Machine%20Learning&descAlignY=60&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&height=200\&color=0:090979,50:00D4FF,100:7B2FF7\&text=Aman%20Verma\&fontSize=55\&fontColor=ffffff\&fontAlignY=38\&desc=Backend%20Developer%20%7C%20Machine%20Learning\&descAlignY=60\&animation=fadeIn)" />
+<h3 align="center">🚀 A dedicated and passionate Full Stack Developer from India 🚀</h3>
 
-\<a href="[https://git.io/typing-svg](https://git.io/typing-svg)">
-\<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D4FF&center=true&vCenter=true&width=650&lines=Backend+Developer;Building+Scalable+Web+Applications;Integrating+Machine+Learning+Models;Turning+Ideas+Into+Real+Products](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=00D4FF\&center=true\&vCenter=true\&width=650\&lines=Backend+Developer;Building+Scalable+Web+Applications;Integrating+Machine+Learning+Models;Turning+Ideas+Into+Real+Products)" alt="Typing SVG" />
-\</a>
-
-\<br/>
-
-**I love building things with code, developing backend systems, and integrating machine learning models into web applications.**
-
-\<br/>
-
-\<a href="[https://github.com/aman9483](https://github.com/aman9483)">
-\<img src="[https://img.shields.io/github/followers/aman9483?style=for-the-badge&logo=github&color=181717](https://img.shields.io/github/followers/aman9483?style=for-the-badge\&logo=github\&color=181717)" />
-\</a>
-\<img src="[https://komarev.com/ghpvc/?username=aman9483&style=for-the-badge&color=blueviolet](https://komarev.com/ghpvc/?username=aman9483\&style=for-the-badge\&color=blueviolet)" />
-\<a href="mailto\:amankumarverma251\@gmail.com">
-\<img src="[https://img.shields.io/badge/Available_for_Freelance-00C853?style=for-the-badge&logo=freelancer&logoColor=white](https://img.shields.io/badge/Available_for_Freelance-00C853?style=for-the-badge\&logo=freelancer\&logoColor=white)" />
-\</a>
-
-\</div>
+<p align="center">
+  <img src="https://img.shields.io/github/followers/aman9483?label=Followers&style=social" alt="followers" /> 
+  <img src="https://komarev.com/ghpvc/?username=aman9483&label=Profile%20views&color=0e75b6&style=flat" alt="aman9483" /> 
+  <img src="https://img.shields.io/github/stars/aman9483?affiliations=OWNER%2CCONTRIBUTOR&style=social" alt="stars" />
+</p>
 
 ---
 
-\<img src="[https://capsule-render.vercel.app/api?type=rect&height=3&color=0:00D4FF,100:7B2FF7](https://capsule-render.vercel.app/api?type=rect\&height=3\&color=0:00D4FF,100:7B2FF7)" width="100%" />
+### 👨‍💻 About Me
 
-## 👨‍💻 About Me
+- 🌱 I’m currently building projects using **Mern Stack**.
+- 💬 Ask me about **HTML, CSS, JavaScript, React, Next.js, Framer Motion, Node.js, Express, MongoDB, MySQL, PostgreSQL**.
+- 👨‍💻 My portfolio is available at [Portfolio Website](https://aman-s-potfolio-ty4r.vercel.app/)
+- 📫 Reach me at **amankumarverma251@gmail.com**
+- ⚡ Fun fact: **I believe I'm funny (at least my console thinks so 😄)**
 
-```python
-class AmanVerma:
-
-    def __init__(self):
-        self.role = "Software Developer"
-        self.focus = [
-            "Backend Development",
-            "Machine Learning",
-            "Web Applications"
-        ]
-        self.languages = ["Python", "JavaScript", "SQL"]
-        self.interests = [
-            "Building scalable systems",
-            "Integrating ML models",
-            "Learning new technologies"
-        ]
-
-    def say_hi(self):
-        print("Always building something new!")
-
-me = AmanVerma()
-me.say_hi()
-```
-
-- 🔭 Building backend systems and full-stack applications.
-- 🤖 Integrating machine learning models into real-world applications.
-- ⚙️ Interested in APIs, databases, and software architecture.
-- 🌱 Constantly learning and experimenting with new technologies.
-- 💼 Open to freelance projects and collaboration.
+<div align="center">
+  <h2>📫 Connect with Me</h2>
+  <a href="https://www.linkedin.com/in/aman-verma-3014a9226/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:amankumarverma251@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://twitter.com/yoaman17" target="_blank">
+    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" />
+  </a>
+  <a href="https://aman-s-potfolio-ty4r.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white" />
+  </a>
+</div>
 
 ---
 
-## ⚡ What I Do
+### 🚀 Projects Showcase
 
-\<div align="center">
+Here's a glimpse of my featured projects. Check them out:
 
-\<table>
-\<tr>
-\<td width="50%" align="center">
+- [**Yumzo**](https://github.com/aman9483/Yumzo) -🚀Yumzo is a high-performance food delivery app that provides a seamless user experience with fast, reliable order tracking and a sleek interface. It lets users explore a wide variety of cuisines and place orders effortlessly. Built with modern technologies, Yumzo guarantees a smooth experience from browsing to checkout.
 
-\<img src="[https://img.shields.io/badge/BACKEND-Development-00D4FF?style=for-the-badge&logo=serverless&logoColor=white](https://img.shields.io/badge/BACKEND-Development-00D4FF?style=for-the-badge\&logo=serverless\&logoColor=white)" />
+- [**UrbanValley**](https://github.com/Aman9483/job-junction) - 🚀UrbanValley is an e-commerce platform for trendy fashion enthusiasts. This full-stack online clothing store lets customers browse through collections, apply filters, and complete purchases with ease. Built with cutting-edge technologies, UrbanValley offers a smooth and secure shopping experience.
 
-### ⚙️ Backend Engineering
+- [**StayEase**](https://stayease01.netlify.app/) - 🚀StayEase is a feature-rich hotel room booking application offering advanced filtering, search, and booking functionalities. Customers can log in, explore diverse hotels, and book rooms directly through a seamless user interface. A comprehensive admin panel allows efficient hotel management.
+  
+-  [**CoffeeCove**](https://coffeecove.vercel.app/) -🚀Coffee Cove is a frontend web application crafted for coffee enthusiasts, showcasing a sleek and interactive user interface. Built using ReactJS, Framer Motion, and Tailwind CSS, it provides a visually appealing experience for exploring various coffee blends.. This project highlights my expertise in creating dynamic & responsive ui .
 
-Building the logic that powers applications.
 
-- REST APIs
-- Authentication systems
-- Database architecture
-- Server-side development
-- Application integration
 
-\</td>
-\<td width="50%" align="center">
+### 🛠 Languages and Tools
 
-\<img src="[https://img.shields.io/badge/MACHINE-Learning-7B2FF7?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/MACHINE-Learning-7B2FF7?style=for-the-badge\&logo=scikitlearn\&logoColor=white)" />
-
-### 🤖 Machine Learning
-
-Making applications smarter with ML.
-
-- ML model development
-- Model integration
-- Python-based ML
-- Data processing
-- Intelligent applications
-
-\</td>
-\</tr>
-\</table>
-
-\</div>
-
----
-
-## 🧰 Technologies & Tools
-
-\<div align="center">
-
-### Languages
-
-\<img src="[https://skillicons.dev/icons?i=python,javascript,html,css&theme=dark](https://skillicons.dev/icons?i=python,javascript,html,css\&theme=dark)" />
-
-### Backend & Frameworks
-
-\<img src="[https://skillicons.dev/icons?i=nodejs,express,react,nextjs&theme=dark](https://skillicons.dev/icons?i=nodejs,express,react,nextjs\&theme=dark)" />
-
-### Databases
-
-\<img src="[https://skillicons.dev/icons?i=mongodb,mysql,postgres&theme=dark](https://skillicons.dev/icons?i=mongodb,mysql,postgres\&theme=dark)" />
-
-### Machine Learning & Data
-
-\<img src="[https://skillicons.dev/icons?i=python,sklearn&theme=dark](https://skillicons.dev/icons?i=python,sklearn\&theme=dark)" />
-
-### Tools & Platforms
-
-\<img src="[https://skillicons.dev/icons?i=git,github,postman,aws,vscode&theme=dark](https://skillicons.dev/icons?i=git,github,postman,aws,vscode\&theme=dark)" />
-
-\</div>
-
----
-
-## 🚀 Featured Projects
-
-\<div align="center">
-
-\<a href="[https://github.com/aman9483/Yumzo](https://github.com/aman9483/Yumzo)">
-\<img src="[https://github-readme-stats.vercel.app/api/pin/?username=aman9483&repo=Yumzo&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=aman9483\&repo=Yumzo\&theme=tokyonight\&hide_border=true)" />
-\</a>
-\<a href="[https://github.com/Aman9483/job-junction](https://github.com/Aman9483/job-junction)">
-\<img src="[https://github-readme-stats.vercel.app/api/pin/?username=aman9483&repo=job-junction&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=aman9483\&repo=job-junction\&theme=tokyonight\&hide_border=true)" />
-\</a>
-
-\</div>
-
-### 🍔 Yumzo
-
-Full-stack food delivery application with customer and restaurant panels, order management, real-time updates, and payment integration.
-
-### 🛍️ UrbanValley
-
-E-commerce application with product collections, filtering, and online shopping functionality.
-
-### 🏨 StayEase
-
-Hotel booking platform with search, filtering, booking functionality, and an admin panel.
-
-### ☕ CoffeeCove
-
-Interactive coffee-themed frontend application built using React, Framer Motion, and Tailwind CSS.
+<p align="center">
+  <a href="https://aws.amazon.com" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/>
+  </a>
+  <a href="https://getbootstrap.com" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/>
+  </a>
+  <a href="https://expressjs.com" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/>
+  </a>
+  <a href="https://www.figma.com/" target="_blank" rel="noreferrer">
+    <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/>
+  </a>
+  <a href="https://firebase.google.com/" target="_blank" rel="noreferrer">
+    <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/>
+  </a>
+  <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
+    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/>
+  </a>
+  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/>
+  </a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
+  </a>
+  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/>
+  </a>
+  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/>
+  </a>
+  <a href="https://nextjs.org/" target="_blank" rel="noreferrer">
+    <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/>
+  </a>
+  <a href="https://nodejs.org" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/>
+  </a>
+  <a href="https://postman.com" target="_blank" rel="noreferrer">
+    <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/>
+  </a>
+  <a href="https://www.python.org" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
+  </a>
+  <a href="https://reactjs.org/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/>
+  </a>
+  <a href="https://redux.js.org" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/>
+  </a>
+  <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer">
+    <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/>
+  </a>
+</p>
 
 ---
 
-## 📈 GitHub Analytics
+### 🔥 Stats and Contributions
 
-\<div align="center">
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=aman9483&show_icons=true&theme=radical" alt="aman9483" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=aman9483&theme=radical" width="48%" />
+</div>
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=aman9483&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=aman9483\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
-
-\<img width="49%" src="[https://github-readme-streak-stats.herokuapp.com/?user=aman9483&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=aman9483\&theme=tokyonight\&hide_border=true)" />
-
-\<br/>\<br/>
-
-\<img width="50%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=aman9483&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=aman9483\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-
-\</div>
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=aman9483&langs_count=8&layout=compact&theme=radical" alt="Top Languages" width="48%" />
+</div>
 
 ---
 
-## 📊 Contribution Graph
+### 🐍 My Contributions
 
-\<div align="center">
-
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=aman9483&bg_color=1a1b27&color=70a5fd&line=00d4ff&point=ffffff&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=aman9483\&bg_color=1a1b27\&color=70a5fd\&line=00d4ff\&point=ffffff\&area=true\&hide_border=true)" width="100%" />
-
-\</div>
+<div align="center">
+  <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" alt="Snake animation" />
+</div>
 
 ---
 
-## 🐍 Watch My Contributions Come Alive!
 
-\<div align="center">
 
-\<img src="[https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="Contribution Snake Animation" />
+### 🎯 Aim & Goals
 
-\</div>
-
----
-
-## 🤝 Let's Build Something Together
-
-\<div align="center">
-
-### Have an idea? Let's turn it into reality.
-
-I enjoy building web applications, backend systems, and ML-powered solutions.
-
-\<br/>
-
-\<a href="mailto\:amankumarverma251\@gmail.com"> \<img src="[https://img.shields.io/badge/CONTACT_ME-00D4FF?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/CONTACT_ME-00D4FF?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a> \<a href="[https://www.linkedin.com/in/aman-verma-3014a9226/](https://www.linkedin.com/in/aman-verma-3014a9226/)"> \<img src="[https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a> \<a href="[https://aman-s-potfolio-ty4r.vercel.app/](https://aman-s-potfolio-ty4r.vercel.app/)"> \<img src="[https://img.shields.io/badge/PORTFOLIO-7B2FF7?style=for-the-badge&logo=google-chrome&logoColor=white](https://img.shields.io/badge/PORTFOLIO-7B2FF7?style=for-the-badge\&logo=google-chrome\&logoColor=white)" /> \</a>
-
-\<br/>\<br/>
-
-**⚡ Code. Build. Integrate. Repeat.**
-
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:090979,50:00D4FF,100:7B2FF7](https://capsule-render.vercel.app/api?type=waving\&height=120\&section=footer\&color=0:090979,50:00D4FF,100:7B2FF7)" />
-
-\</div>
+- Contributing  to **Open Source** projects.
+- Enhancing knowledge in **Web Development**.
+ now make it more advance animation readme file this is older when i just kknown web development i want to build this readme or github for freelance
