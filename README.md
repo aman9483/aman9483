@@ -14,10 +14,10 @@ Building modern web applications, scalable backend systems, and intelligent digi
 
 <br/>
 
-<a href="https://aman-s-potfolio-ty4r.vercel.app/">
+<a href="https://amanbankai.netlify.app/">
 <img src="https://img.shields.io/badge/🌐_Portfolio-Visit_My_Work-06B6D4?style=for-the-badge" />
 </a>
-<a href="mailto:amankumarverma251@gmail.com">
+<a href="mailto:aman.verma9483@gmail.com">
 <img src="https://img.shields.io/badge/💼_Hire_Me-Available_for_Freelance-22C55E?style=for-the-badge" />
 </a>
 <a href="https://www.linkedin.com/in/aman-verma-3014a9226/">
